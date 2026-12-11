@@ -1,1 +1,1 @@
-# Sql-practice-tasks-
+# Sql-practice-tasks
